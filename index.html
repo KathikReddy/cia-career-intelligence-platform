@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CIA Career Intelligence Platform - Explore career opportunities and discover jobs based on your skills.">
+    <title>CIA | Career Intelligence Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav aria-label="Main navigation">
+            <a href="index.html" class="logo">CIA Careers</a>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#jobs">Explore Jobs</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <h1>Discover Your Next Career Opportunity</h1>
+            <p>Find opportunities that match your skills, interests and career goals.</p>
+
+            <form id="search-form" role="search">
+                <div class="form-group">
+                    <label for="skill">Search by Skill</label>
+                    <input type="search" id="skill" name="skill"
+                           placeholder="Python, Java, React...">
+                </div>
+
+                <div class="form-group">
+                    <label for="location">Location</label>
+                    <select id="location" name="location">
+                        <option value="">All Locations</option>
+                        <option value="Hyderabad">Hyderabad</option>
+                        <option value="Bengaluru">Bengaluru</option>
+                        <option value="Remote">Remote</option>
+                    </select>
+                </div>
+
+                <button type="submit">Search Jobs</button>
+            </form>
+        </section>
+
+        <section id="jobs">
+            <h2>Explore Career Opportunities</h2>
+            <p>Sample job listings for demonstration purposes only.</p>
+
+            <div id="job-list" class="job-grid">
+
+                <article class="job-card">
+                    <h3>Full Stack Developer Intern</h3>
+                    <p>Company: DemoTech Solutions</p>
+                    <p>Location: Hyderabad</p>
+                    <p>Skills: React, JavaScript, Node.js</p>
+                    <p>Type: Internship</p>
+                </article>
+
+                <article class="job-card">
+                    <h3>Python Backend Developer</h3>
+                    <p>Company: DemoCloud Technologies</p>
+                    <p>Location: Bengaluru</p>
+                    <p>Skills: Python, Django, SQL</p>
+                    <p>Type: Full Time</p>
+                </article>
+
+                <article class="job-card">
+                    <h3>AI Engineering Intern</h3>
+                    <p>Company: DemoAI Labs</p>
+                    <p>Location: Remote</p>
+                    <p>Skills: Python, Machine Learning, AI</p>
+                    <p>Type: Internship</p>
+                </article>
+
+                <article class="job-card">
+                    <h3>Java Developer Intern</h3>
+                    <p>Company: DemoSoft Systems</p>
+                    <p>Location: Hyderabad</p>
+                    <p>Skills: Java, Spring Boot, MySQL</p>
+                    <p>Type: Internship</p>
+                </article>
+
+                <article class="job-card">
+                    <h3>Frontend Developer</h3>
+                    <p>Company: DemoWeb Studio</p>
+                    <p>Location: Remote</p>
+                    <p>Skills: HTML, CSS, JavaScript, React</p>
+                    <p>Type: Full Time</p>
+                </article>
+
+                <article class="job-card">
+                    <h3>Data Analyst Intern</h3>
+                    <p>Company: DemoData Analytics</p>
+                    <p>Location: Bengaluru</p>
+                    <p>Skills: Python, SQL, Excel</p>
+                    <p>Type: Internship</p>
+                </article>
+
+            </div>
+
+            <p id="empty-state" role="status" hidden>
+                No matching jobs found.
+            </p>
+        </section>
+
+        <section id="about">
+            <h2>About CIA Career Intelligence</h2>
+            <p>
+                CIA Career Intelligence Platform is an internship
+                practice project designed to explore AI-powered
+                career recommendations, skill-based job matching
+                and career pathway mapping.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 CIA Career Intelligence Platform</p>
+        <p>Cynaris Solutions Internship Practice Project</p>
+        <p>Demonstration website — not an official recruitment portal.</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

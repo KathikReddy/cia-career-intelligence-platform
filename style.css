@@ -1,0 +1,404 @@
+
+:root {
+    --primary: #007f86;
+    --primary-dark: #005b63;
+    --navy: #10243a;
+    --background: #f4f7fb;
+    --white: #ffffff;
+    --text: #172b42;
+    --muted: #536579;
+    --border: #dce4ed;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* Navigation */
+
+header {
+    background: var(--navy);
+    padding: 20px 6%;
+}
+
+nav {
+    max-width: 1280px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    color: var(--white);
+    font-size: 26px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav ul a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav ul a:hover {
+    color: #5eead4;
+}
+
+/* Hero section */
+
+.hero {
+    background: linear-gradient(135deg, #10243a, #007f86);
+    color: var(--white);
+    text-align: center;
+    padding: 80px 6%;
+}
+
+.hero h1 {
+    font-size: clamp(28px, 4vw, 46px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #e2e8f0;
+    margin-bottom: 35px;
+}
+
+/* Search form */
+
+#search-form {
+    max-width: 900px;
+    margin: auto;
+    padding: 24px;
+    background: var(--white);
+    border-radius: 14px;
+    display: flex;
+    align-items: flex-end;
+    gap: 18px;
+    text-align: left;
+    box-shadow: 0 10px 30px #00000020;
+}
+
+.form-group {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+label {
+    color: var(--text);
+    font-weight: 600;
+    font-size: 14px;
+}
+
+input,
+select {
+    width: 100%;
+    height: 48px;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--white);
+    font: inherit;
+    color: var(--text);
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+button {
+    height: 48px;
+    padding: 0 26px;
+    border: none;
+    border-radius: 8px;
+    background: var(--primary);
+    color: var(--white);
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+button:hover {
+    background: var(--primary-dark);
+}
+
+/* Job listings */
+
+#jobs {
+    max-width: 1280px;
+    margin: auto;
+    padding: 60px 6%;
+}
+
+#jobs h2,
+#about h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+#jobs > p {
+    color: var(--muted);
+    margin-bottom: 28px;
+}
+
+.job-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.job-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--primary);
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 12px #10243a08;
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+    overflow-wrap: anywhere;
+}
+
+.job-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px #10243a15;
+}
+
+.job-card h3 {
+    font-size: 20px;
+    color: var(--primary-dark);
+    margin-bottom: 16px;
+}
+
+.job-card p {
+    font-size: 15px;
+    color: var(--muted);
+    margin-bottom: 10px;
+}
+
+.job-card p:last-child {
+    display: inline-block;
+    background: #e0f2f1;
+    color: var(--primary-dark);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+/* Empty state */
+
+#empty-state {
+    text-align: center;
+    padding: 40px;
+    background: var(--white);
+    border-radius: 12px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* About section */
+
+#about {
+    max-width: 1100px;
+    margin: 0 auto 60px;
+    padding: 40px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    text-align: center;
+}
+
+#about p {
+    color: var(--muted);
+}
+
+/* Footer */
+
+footer {
+    background: var(--navy);
+    color: #e2e8f0;
+    padding: 30px 6%;
+    text-align: center;
+}
+
+footer p {
+    margin: 6px 0;
+    font-size: 14px;
+}
+
+footer p:last-child {
+    color: #a9bacb;
+    font-size: 12px;
+}
+
+
+
+/* Day 4 - Responsive Design */
+
+/* Tablet: 601px to 1024px */
+
+@media screen and (max-width: 1024px) {
+
+    header {
+        padding: 18px 4%;
+    }
+
+    .hero {
+        padding: 60px 5%;
+    }
+
+    #search-form {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .form-group {
+        flex: 1 1 40%;
+    }
+
+    #search-form button {
+        width: 100%;
+    }
+
+    #jobs {
+        padding: 40px 5%;
+    }
+
+    .job-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    #about {
+        margin: 0 5% 40px;
+        padding: 30px;
+    }
+}
+
+/* Mobile: 600px and below */
+
+@media screen and (max-width: 600px) {
+
+    header {
+        padding: 16px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    nav ul a {
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 45px 16px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 15px;
+        margin-bottom: 24px;
+    }
+
+    #search-form {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 18px;
+        gap: 14px;
+    }
+
+    .form-group {
+        width: 100%;
+        flex: auto;
+    }
+
+    input,
+    select {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    #search-form button {
+        width: 100%;
+    }
+
+    #jobs {
+        padding: 32px 16px;
+    }
+
+    #jobs h2,
+    #about h2 {
+        font-size: 24px;
+    }
+
+    .job-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .job-card {
+        padding: 20px;
+    }
+
+    .job-card h3 {
+        font-size: 18px;
+    }
+
+    #about {
+        margin: 0 16px 32px;
+        padding: 24px 18px;
+    }
+
+    footer {
+        padding: 24px 16px;
+    }
+}
