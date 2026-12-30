@@ -66,3 +66,17 @@ Full Stack Development Intern
 This is an internship practice project.
 All current job listings are fictional sample data.
 This is not an official recruitment portal.
+
+
+## Week 1 Milestones
+
+- Day 1: Semantic HTML career portal
+- Day 2: CSS Flexbox and Grid styling
+- Day 3: JavaScript skill and location filters
+- Day 4: Responsive design and device testing
+- Day 5: GitHub repository and database schema planning
+
+## Database Architecture
+
+See [Database Schema](docs/schema.md) for the proposed
+database design.
